@@ -12,8 +12,8 @@ A competition-grade **Sumo Robot** built with **Arduino UNO**, **HC-05 Bluetooth
 
 ## 📂 Repository Contents
 
-- `media/` — Build photos and competition/testing demo video
+- `media/` - Build photos and competition/testing demo video
 
 ## 👤 Author
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
