@@ -4,11 +4,11 @@ A competition-grade **Sumo Robot** built with **Arduino UNO**, **HC-05 Bluetooth
 
 ![Sumo Robot](media/IMG_20240524_022246.jpg)
 
-## 🛠️ Hardware Stack
+## 🛠️ Hardware Stack & Models
 
-- **Microcontroller:** Arduino UNO
-- **Wireless Control:** HC-05 Bluetooth SPP Module (mobile app controlled)
-- **Actuation:** L298 Motor Driver + High-torque DC geared motors
+- **Microcontroller:** **Arduino UNO**
+- **Wireless Control:** **HC-05** Bluetooth SPP Module (mobile app controlled)
+- **Actuation:** **L298** Dual H-Bridge Motor Driver + High-torque DC geared motors
 
 ## 📂 Repository Contents
 
